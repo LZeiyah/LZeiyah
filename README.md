@@ -1,6 +1,14 @@
-## Hi there 👋
+## Hey! I'm Zeiyah
 
-<!--
+About me
+- I am first year student currently majoring in Computer Science
+
+Description
+- 
+
+cultural Background
+- 
+<!-- 
 **LZeiyah/LZeiyah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
